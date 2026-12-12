@@ -1,5 +1,7 @@
 # TechFlow Solutions Website
 
+[![Deploy to GitHub Pages](https://github.com/ka5haun/COMPSVIII-Assignment2/actions/workflows/deploy.yml/badge.svg?branch=main)](https://github.com/ka5haun/COMPSVIII-Assignment2/actions/workflows/deploy.yml)
+
 A modern, responsive website for TechFlow Solutions - a web development company specializing in custom websites for small businesses.
 
 ## Project Structure
@@ -41,8 +43,8 @@ techflow-website/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/techflow-website.git
-   cd techflow-website
+   git clone https://github.com/ka5haun/COMPSVIII-Assignment2.git
+cd COMPSVIII-Assignment2
    ```
 
 2. Open the project in your text editor:
@@ -66,7 +68,7 @@ This project follows a professional Git workflow:
 
 The website is automatically deployed to GitHub Pages using GitHub Actions when changes are pushed to the `main` branch.
 
-**Live Site**: [Your GitHub Pages URL will appear here]
+**Live Site**: [TechFlow Solutions](https://ka5haun.github.io/COMPSVIII-Assignment2/)
 
 ## Development Workflow
 
